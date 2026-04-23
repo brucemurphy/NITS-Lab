@@ -177,9 +177,6 @@ static void PrintWmiBrightnessInfo()
 
 // ── Helpers ───────────────────────────────────────────────────────────────────
 
-static string FormatNullable(float? value, string unit) =>
-    value.HasValue ? $"{value.Value:F2} {unit}" : "N/A";
-
 static string FormatBytes(object? raw)
 {
     if (raw is null) return "N/A";
